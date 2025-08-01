@@ -1,0 +1,88 @@
+/* Verão 768px */
+@media (max-width: 769px) {
+    .title {
+        font-size: 3em;
+    }
+
+    .subtitle {
+        font-size: 2em;
+    }
+
+    .segunda-sec img {
+        width: 50vw;
+    }
+
+}
+
+
+/* Versão 425px */
+
+@media (max-width: 426px) {
+    header .d-flex{
+        display: block;
+    }
+
+    header{
+        text-align: center;
+    }
+
+    .btn-primary {
+        display: inline-block;
+        margin-top: 20px;
+    }
+
+    header img{
+        margin-bottom: 10px;
+    }
+
+    .bg-img img{
+        width: 80vw;
+    }
+
+    .title {
+        font-size: 2.7em;
+        text-align: center;
+    }
+
+   .segunda-sec img{
+    display: none;
+   }
+
+   .segunda-sec {
+    padding: 30PX;
+   }
+
+   .title-sec {
+    margin-bottom: 10px;
+   }
+
+}
+
+/* Versão 320px */
+
+@media (max-width: 321px) {
+    
+    header nav a {
+        display: block;
+        margin-bottom: 10px;
+        font-size: 1.3em;
+    }
+
+    .subtitle {
+        text-align: center;
+    }
+
+    footer .d-flex {
+        display: block;
+    }
+
+    footer {
+        text-align: center;
+    }
+
+    footer .icones {
+        justify-content: center;
+        margin: 20px;
+        display: flex;
+    }
+}
